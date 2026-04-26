@@ -1,0 +1,114 @@
+[
+    {
+        "file": "generated_dataset\\clean\\clean_AC DC (Back In Black) -01- Hells Bells-6.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_AC DC (Back In Black) -01- Hells Bells-6.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Bobby Sox Blues-12.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Bobby Sox Blues-12.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Debussy, Violin Sonata - 1 Allegro vivo-14.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Debussy, Violin Sonata - 1 Allegro vivo-14.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Madredeus - Oica la o Senhor Vinho-5.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Madredeus - Oica la o Senhor Vinho-5.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Metallica - Nothing Else Matters-10.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Metallica - Nothing Else Matters-10.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Mireille Mathieu & Ennio Morricone - 01 - Un Jour Tu Reviendras-5.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Mireille Mathieu & Ennio Morricone - 01 - Un Jour Tu Reviendras-5.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Papa John Creach - Papa Blues - 01 - Sweet Life Blues-5.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Papa John Creach - Papa Blues - 01 - Sweet Life Blues-5.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Partido Alto-7.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Partido Alto-7.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Reuben Wilson - Inner City Blues (Makes Me Wanna Holler)-6.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Reuben Wilson - Inner City Blues (Makes Me Wanna Holler)-6.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Segovia, Andre\u00a6\u00fcs - The Art Of Segovia (1 Of 2) - 01 - Recuerdos De La Alhambra, For Guitar-1.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Segovia, Andre\u00a6\u00fcs - The Art Of Segovia (1 Of 2) - 01 - Recuerdos De La Alhambra, For Guitar-1.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Segovia, Andre\u00a6\u00fcs - The Art Of Segovia (1 Of 2) - 01 - Recuerdos De La Alhambra, For Guitar-10.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Segovia, Andre\u00a6\u00fcs - The Art Of Segovia (1 Of 2) - 01 - Recuerdos De La Alhambra, For Guitar-10.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_Zamfir - The Lonely Shepherd - 01 - The Lonely Shepherd-19.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_Zamfir - The Lonely Shepherd - 01 - The Lonely Shepherd-19.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_arvo p_rt - alina - 01 - spiegel im spiegel-14.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_arvo p_rt - alina - 01 - spiegel im spiegel-14.wav",
+        "label": "scratched"
+    },
+    {
+        "file": "generated_dataset\\clean\\clean_satie - 1ere gymnopedie. lent et douloureux-4.wav",
+        "label": "clean"
+    },
+    {
+        "file": "generated_dataset\\defective\\defective_satie - 1ere gymnopedie. lent et douloureux-4.wav",
+        "label": "scratched"
+    }
+]

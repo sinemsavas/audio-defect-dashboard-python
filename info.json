@@ -1,0 +1,101 @@
+{
+    "name": "C:/Users/ssine/Desktop/internship/SINEM/Audio per test/test_audio_1.mp3",
+    "cycles": 3,
+    "length": 6.2935,
+    "pop_count": 0,
+    "pop_info": [
+        []
+    ],
+    "click_count": 0,
+    "click_info": [
+        []
+    ],
+    "crackle_count": 2,
+    "crackle_info": [
+        [
+            {
+                "time": 1.024,
+                "centroid": 1386.0543139817742,
+                "zcr": 0.015234375,
+                "rms": 0.34734809398651123,
+                "type": "crackle"
+            },
+            {
+                "time": 5.802666666666667,
+                "centroid": 1838.031267325025,
+                "zcr": 0.0216796875,
+                "rms": 0.24463438987731934,
+                "type": "crackle"
+            }
+        ]
+    ],
+    "pop_count_extra": 0,
+    "pop_info_extra": [
+        []
+    ],
+    "click_count_extra": 0,
+    "click_info_extra": [
+        []
+    ],
+    "crackle_count_extra": 7,
+    "crackle_info_extra": [
+        [
+            {
+                "time": 0.9706666666666667,
+                "centroid": 1322.5807405969626,
+                "zcr": 0.009375,
+                "rms": 0.21915681660175323,
+                "type": "crackle"
+            },
+            {
+                "time": 1.4186666666666667,
+                "centroid": 1049.0893349625278,
+                "zcr": 0.0171875,
+                "rms": 0.2729906439781189,
+                "type": "crackle"
+            },
+            {
+                "time": 1.568,
+                "centroid": 1416.7003212954758,
+                "zcr": 0.01923828125,
+                "rms": 0.23925694823265076,
+                "type": "crackle"
+            },
+            {
+                "time": 2.538666666666667,
+                "centroid": 1955.8006494206488,
+                "zcr": 0.03583984375,
+                "rms": 0.2558072507381439,
+                "type": "crackle"
+            },
+            {
+                "time": 3.509333333333333,
+                "centroid": 3548.9496926908932,
+                "zcr": 0.10888671875,
+                "rms": 0.1654691845178604,
+                "type": "crackle"
+            },
+            {
+                "time": 4.405333333333333,
+                "centroid": 1412.4915835959896,
+                "zcr": 0.0236328125,
+                "rms": 0.3260341286659241,
+                "type": "crackle"
+            },
+            {
+                "time": 5.824,
+                "centroid": 1943.3958318092948,
+                "zcr": 0.03701171875,
+                "rms": 0.27205830812454224,
+                "type": "crackle"
+            }
+        ]
+    ],
+    "frequency_exit_1": [],
+    "frequency_exit_count_1": 0,
+    "frequency_exit_2": [],
+    "frequency_exit_count_2": 0,
+    "artefact_valide_check": false,
+    "frequency_exit_check": true,
+    "total_audio_check": false
+}
