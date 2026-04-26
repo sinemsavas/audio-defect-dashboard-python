@@ -1,4 +1,4 @@
-# 🎧 Audio Quality Inspection Dashboard
+# Audio Quality Inspection Dashboard
 
 A rule-based audio defect detection system designed to analyze vinyl recordings and identify common artefacts such as **clicks, pops, and crackles**, supported by an interactive Streamlit dashboard.
 
@@ -18,7 +18,7 @@ The system is based on **signal processing techniques**
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 .
@@ -141,7 +141,7 @@ Inside the dashboard:
 
 ---
 
-## 📧 Email Configuration (IMPORTANT)
+## Email Configuration (IMPORTANT)
 
 Before using email functionality, update credentials in:
 
@@ -152,7 +152,7 @@ from_email = "your_email@gmail.com"
 app_password = "your_app_password"
 ```
 
-⚠️ Notes:
+Important Notes:
 
 * Use a **Gmail App Password**
 * Do NOT use your real password
@@ -211,7 +211,7 @@ dataset_results.json
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * Machine learning-based classification
 * Real-time detection
@@ -221,13 +221,13 @@ dataset_results.json
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 Sinem Savas
 Audio Signal Processing Project
 
 ---
 
-## 📜 License
+## License
 
 This project is intended for academic and research purposes.
